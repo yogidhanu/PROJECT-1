@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jarmin AI – Auto ML Trainer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Jarmin AI – Auto ML Trainer</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        
+        <label>Upload CSV File</label>
+        <input type="file" name="csv_file" required>
+
+        <label>Select Target Column</label>
+        <select name="target" required>
+            <option value="">-- Select Target Column --</option>
+            <option value="age">age</option>
+            <option value="salary">salary</option>
+            <option value="bought">bought</option>
+        </select>
+
+        <button type="submit">Train Model</button>
+    </form>
+</div>
+
+</body>
+</html>
